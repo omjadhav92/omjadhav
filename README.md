@@ -1,4 +1,4 @@
 # omjadhav
 this is my first repository
 <br>
-author-om jadhav
+author-om jadhav(appana collge)
